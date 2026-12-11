@@ -1,0 +1,40 @@
+23:51:30 writer head: use #256945 matched=no ms=3563
+23:51:30 writer head: use #256925 matched=no ms=3603
+23:51:30 writer head: use #256928 matched=no ms=3561
+23:51:30 writer head: use #256944 matched=no ms=3567
+23:51:30 writer head: use #256921 matched=no ms=3559
+23:51:30 writer head: use #256946 matched=no ms=3648
+23:51:30 writer head: use #256929 matched=no ms=3577
+23:51:30 writer head: use #256935 matched=no ms=3566
+23:51:30 writer head: use #256950 matched=no ms=3603
+23:51:30 writer head: use #256927 matched=no ms=3551
+23:51:30 writer head: use #256939 matched=no ms=3663
+23:51:30 writer head: use #256915 matched=no ms=3666
+23:51:30 writer head: use #256941 matched=no ms=3258
+23:51:30 writer head: use #256931 matched=no ms=3176
+23:51:30 writer head: use #256914 matched=no ms=3312
+23:51:30 writer head: use #256918 matched=no ms=3451
+23:51:30 writer head: use #256954 matched=no ms=3395
+23:51:30 writer head: use #256942 matched=no ms=3577
+23:51:30 writer head: use #256947 matched=no ms=3483
+23:51:30 writer head: use #256938 matched=no ms=3134
+23:51:30 writer head: use #256922 matched=no ms=3538
+23:51:30 writer head: use #256930 matched=no ms=3820
+23:51:30 writer head: use #256936 matched=no ms=3162
+23:51:30 writer head: use #256948 matched=no ms=3195
+23:51:30 writer head: use #256951 matched=no ms=2960
+23:51:30 writer head: use #256949 matched=no ms=3640
+23:51:30 writer head: use #256924 matched=no ms=3013
+23:51:30 writer head: use #256926 matched=no ms=3067
+dedicated writer credits: 0/0 acknowledged
+23:51:31 writer head: use #256917 matched=no ms=3189
+23:51:32 writer head: use #256913 matched=no ms=3283
+23:51:36 budget (App token, limit 15000): core 14580, graphql 9934, queue 2907, busy 52/52
+23:51:36 review disk: 18229 MB free, checkout budget 52
+23:51:36 budget pace: 16 calls/min, 39 min to reset, slots allowed 52
+23:51:37 writer head: use #256932 matched=no ms=3660
+23:51:40 refresh: base.lock was busy, 5 tries skipped without waiting
+23:51:49 budget (App token, limit 15000): core 14577, graphql 9933, queue 2905, busy 52/52
+23:51:49 review disk: 18155 MB free, checkout budget 52
+23:51:49 budget pace: 15 calls/min, 38 min to reset, slots allowed 52
+dedicated writer credits: 0/0 acknowledged
